@@ -41,6 +41,7 @@ declare enum ConvivaKeys {
     // Init options
     LOG_LEVEL = 'logLevel',
     GATEWAY_URL = 'gatewayUrl',
+    IPV4_IPV6_DETECTION = 'ipv4Ipv6Detection',
 
     // Playback
     BITRATE = 'BITRATE',
@@ -148,6 +149,8 @@ export interface ConvivaUtils {
 export interface ConvivaOptions {
     [ConvivaKeys.LOG_LEVEL]?: number;
     [ConvivaKeys.GATEWAY_URL]?: string;
+    /** Set to true to turn on the IPv4/IPv6 detection global sessions. Default false. */
+    [ConvivaKeys.IPV4_IPV6_DETECTION]?: boolean;
 }
 
 export interface ConvivaDeviceMetadata {
@@ -401,6 +404,7 @@ export interface ConvivaConstants {
     FRAMEWORK_VERSION: ConvivaKeys.FRAMEWORK_VERSION;
     GATEWAY_URL: ConvivaKeys.GATEWAY_URL;
     IMASDK_CONTENT_PLAYER: ConvivaKeys.IMASDK_CONTENT_PLAYER;
+    IPV4_IPV6_DETECTION: ConvivaKeys.IPV4_IPV6_DETECTION;
     IS_LIVE: ConvivaKeys.IS_LIVE;
     LOG_LEVEL: ConvivaKeys.LOG_LEVEL;
     LogLevel: {

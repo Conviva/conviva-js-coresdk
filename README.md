@@ -19,4 +19,4 @@ yarn add @convivainc/conviva-js-coresdk
 ```
 
 ## Note:
-* Refer https://community.conviva.com/ for integration guidelines.
+* Refer https://docs.conviva.com/ for integration guidelines.
