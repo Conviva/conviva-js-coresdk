@@ -1,5 +1,16 @@
 # Changelog
 
+## 4.9.1 (30/DEC/2026)
+### IPv4/IPv6 detection now off by default
+- The two IPv4/IPv6 detection global sessions (c3.IPV4IPV6GlobalSession, sent to the <key>.ipv4 /
+  <key>.ipv6 Conviva hosts) are no longer created unless the app turns them on:
+      options[Conviva.Constants.IPV4_IPV6_DETECTION] = true;   // "ipv4Ipv6Detection", default false
+- Only boolean true enables detection. Passing false or omitting the option keeps detection off silently.
+  Invalid values keep detection off and log one warning in the debug build.
+  When on, the sessions behave as in 4.9.0.
+- Integrations that build Conviva.Client themselves and call Conviva.Analytics.configureExistingClient
+  no longer send these sessions and cannot turn them on.
+
 ## 4.9.0 (16/SEP/2026)
 
 ### Live Latency and Is At Live Edge (CWS 2.9)
